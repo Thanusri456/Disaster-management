@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Raksha AP: Disaster Management",
+  "description": "AI-powered disaster management system for Andhra Pradesh featuring real-time tracking, early warnings, and resource allocation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
